@@ -1,1 +1,6 @@
-Backend-Backup
+# Root level ignores
+.venv/
+__pycache__/
+*.log
+.env
+.DS_Store
