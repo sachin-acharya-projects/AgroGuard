@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# mypy
+.mypy_cache/
+
+# ML/Data Science Specific
+*.pt
+*.pth
+*.onnx
+*.pb
+*.h5
+*.pkl
+*.npy
+*.npz
+
+# Ultralytics / YOLO specific
+runs/
+*.mlmodel
+coreml_results/
+
+# Datasets (Large files/folders)
+datasets/raw/*
+datasets/processed/*
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.idea/
+.vscode/

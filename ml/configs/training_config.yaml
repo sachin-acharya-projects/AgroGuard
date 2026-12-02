@@ -1,0 +1,7 @@
+# Training Configuration for AgroGuard
+
+model_type: yolov8n-cls.pt
+epochs: 10
+imgsz: 224
+batch: 16
+dataset_path: datasets/splits

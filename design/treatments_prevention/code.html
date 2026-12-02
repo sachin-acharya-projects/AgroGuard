@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Treatments for Late Blight - AgroGuard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#616036",
+                        "on-secondary-fixed-variant": "#494921",
+                        "on-primary-fixed-variant": "#215027",
+                        "tertiary-fixed-dim": "#abcbde",
+                        "inverse-on-surface": "#eef2e7",
+                        "surface-tint": "#39693c",
+                        "tertiary-container": "#385767",
+                        "on-tertiary-fixed-variant": "#2b4b5a",
+                        "outline": "#72796f",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#1d1d00",
+                        "primary-fixed-dim": "#9fd49d",
+                        "on-surface-variant": "#414940",
+                        "surface-container-low": "#f1f5ea",
+                        "surface-bright": "#f7fbf0",
+                        "surface": "#f7fbf0",
+                        "on-primary-fixed": "#002106",
+                        "surface-container-highest": "#e0e4d9",
+                        "background": "#f7fbf0",
+                        "tertiary-fixed": "#c7e7fb",
+                        "on-primary-container": "#a0d49e",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#e0e4d9",
+                        "on-secondary-container": "#67663b",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#181d16",
+                        "outline-variant": "#c1c9bd",
+                        "secondary-fixed": "#e8e5af",
+                        "primary": "#15451d",
+                        "surface-dim": "#d7dcd1",
+                        "inverse-surface": "#2d322a",
+                        "on-tertiary-container": "#acccdf",
+                        "inverse-primary": "#9fd49d",
+                        "on-background": "#181d16",
+                        "secondary-container": "#e8e5af",
+                        "surface-container-high": "#e5eadf",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#cbc995",
+                        "on-tertiary-fixed": "#001e2b",
+                        "surface-container": "#ebefe4",
+                        "primary-container": "#2e5d32",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary": "#20404f",
+                        "primary-fixed": "#baf0b8",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .furrow-gradient {
+            background: linear-gradient(135deg, #15451d 0%, #2e5d32 100%);
+        }
+        .glass-nav {
+            background: rgba(247, 251, 240, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-[#f7fbf0] dark:bg-stone-950 sticky top-0 z-50">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-bold text-[#15451d] dark:text-[#88cc8e] font-['Manrope'] tracking-tighter">AgroGuard</span>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-[#616036] dark:text-stone-400 hover:bg-[#f1f5ea] dark:hover:bg-stone-800 transition-colors px-3 py-1 rounded-lg font-['Work_Sans']" href="#">Home</a>
+<a class="text-[#616036] dark:text-stone-400 hover:bg-[#f1f5ea] dark:hover:bg-stone-800 transition-colors px-3 py-1 rounded-lg font-['Work_Sans']" href="#">Analysis</a>
+<a class="text-[#15451d] dark:text-[#88cc8e] font-bold border-b-2 border-[#15451d] px-3 py-1 font-['Work_Sans']" href="#">Treatments</a>
+<a class="text-[#616036] dark:text-stone-400 hover:bg-[#f1f5ea] dark:hover:bg-stone-800 transition-colors px-3 py-1 rounded-lg font-['Work_Sans']" href="#">History</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-[#f1f5ea] transition-colors">
+<span class="material-symbols-outlined text-[#15451d]">dark_mode</span>
+</button>
+<button class="p-2 rounded-full hover:bg-[#f1f5ea] transition-colors">
+<span class="material-symbols-outlined text-[#15451d]">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-12 mb-24">
+<!-- Hero Header -->
+<section class="mb-16">
+<div class="flex flex-col md:flex-row gap-12 items-end">
+<div class="flex-1">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container mb-6">
+<span class="material-symbols-outlined text-sm">warning</span>
+<span class="text-[10px] font-medium uppercase tracking-widest font-label">Pathogen Alert</span>
+</div>
+<h1 class="text-5xl md:text-6xl font-headline font-extrabold text-primary tracking-tight leading-none mb-6">
+                        Treatments for <span class="italic text-secondary">Late Blight</span>
+</h1>
+<p class="text-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                        Phytophthora infestans identified in Sector 4B. This aggressive oomycete requires immediate intervention to prevent total crop failure. Follow the tactical archive below for curative and preventative protocols.
+                    </p>
+</div>
+<div class="w-full md:w-1/3 aspect-[4/3] rounded-xl overflow-hidden shadow-2xl bg-surface-container-low border border-outline-variant/10">
+<img class="w-full h-full object-cover grayscale-[20%] contrast-[1.1]" data-alt="Macro close-up of a tomato leaf showing dark necrotic spots of late blight disease in sharp detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIM1ApKI-6PAYhbvLiG8WX7siu_J74bMi5klfPY7uy5xnTna1fph9RhvcuC9DyFrQiHMialy9VuV6wmmWWpe77Yk-GVnEC_7h90WsFiqHdtLhAl44M-B3S7vZRLT5JRrLMj-12496sEt-eRN3uEgPL_koyWUe2yg3KgyF6bVwEAd0UeBn4wGKZqPAwUA9bUZz27tyru9eQf_vbiQh2XTZQlMtrR5wpEqMzHXeq7SmCRHLUmTUDhMlQwGB8qEHZofmnt27YIm7fjuqu"/>
+</div>
+</div>
+</section>
+<!-- The Furrow Layout (Asymmetric Grid) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Column 1: Immediate & Step-by-Step (The Execution) -->
+<div class="lg:col-span-7 flex flex-col gap-8">
+<!-- Immediate Actions Card -->
+<div class="bg-surface-container-low rounded-xl p-8 border-l-4 border-error">
+<h2 class="text-xl font-headline font-bold text-primary mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-error">priority_high</span>
+                        Immediate Actions
+                    </h2>
+<div class="space-y-6">
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-10 h-10 rounded-full furrow-gradient flex items-center justify-center text-white font-bold font-headline shadow-lg">1</div>
+<div>
+<h3 class="font-bold text-on-surface mb-1">Containment &amp; Pruning</h3>
+<p class="text-sm text-on-surface-variant">Remove all infected foliage during dry conditions. Do not compost; bag and dispose of away from the field.</p>
+</div>
+</div>
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-10 h-10 rounded-full furrow-gradient flex items-center justify-center text-white font-bold font-headline shadow-lg">2</div>
+<div>
+<h3 class="font-bold text-on-surface mb-1">Isolation Buffer</h3>
+<p class="text-sm text-on-surface-variant">Establish a 5-meter quarantine zone around the affected cluster. Avoid moving equipment through this zone.</p>
+</div>
+</div>
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-10 h-10 rounded-full furrow-gradient flex items-center justify-center text-white font-bold font-headline shadow-lg">3</div>
+<div>
+<h3 class="font-bold text-on-surface mb-1">Hydration Shift</h3>
+<p class="text-sm text-on-surface-variant">Cease overhead irrigation immediately. Switch to drip tape to keep foliage bone-dry.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Treatment Options (Tabs/Editorial Layout) -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm">
+<div class="flex items-center gap-8 mb-8 border-b border-outline-variant/10 pb-4">
+<button class="text-primary font-bold border-b-2 border-primary pb-4 -mb-[18px] text-sm tracking-wide">ORGANIC PROTOCOL</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors text-sm tracking-wide pb-4 -mb-[18px]">CHEMICAL CONTROL</button>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="flex flex-col gap-4">
+<div class="aspect-video rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Artisan copper sprayer bottle on a wooden workbench with biological fungicide solutions" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1pxKAyM98okZ-NOp60-z3rF6Hw6Eft1VOiYB-pnDvhiH9xBfR3QS2218TdnWAZfAncluhqrCsQxItE5Xhe9h4HKJeCUhmgtpUacehWwp0m2uHIRpK0cc7cyF21J8nrKjEAc0ilj0DXPprYF03LMdaItLcey2yUarq3Ghlw7WBBNQRvRWNkOWcYZy1J45531WWTwfSAv_jih4ZPZXmvxv8tDFHtMBNdlYNsboJbiCYPdfnYGf9b4zMv7ET2-qOSWwcIv1HicEKbV8Z"/>
+</div>
+<h4 class="font-headline font-bold text-primary">Copper-Based Solutions</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+                                Apply OMRI-listed liquid copper fungicide every 7 days. Ensure full coverage of both upper and lower leaf surfaces. 
+                            </p>
+<span class="text-[10px] font-bold text-secondary uppercase tracking-widest">Efficiency: High</span>
+</div>
+<div class="flex flex-col gap-4">
+<div class="aspect-video rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Microscopic view of beneficial soil bacteria cultures used for biological pest control" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVvXB9YJJWKDre2U-pIifIao1QyPNA1IJMFxnVRjAQkG1sB1N968MYeeNp0O4JU0iAeK6_xaQaYRmmQW4PjTGhwF0G4nQrFBT12EXhNET6FR_Lh_WDpyRa0Bh-YKKHZ2J386uv-1K1xs3NJLlQlN9tZRCfSA_4ti2_mMjodTINJVjhqWiiqGuvmF6t4nPpdAYoKkEsBV9D_cePsDrGjfeZl_sAhe-HbX-dDpRmBCOiFAmERysWhsvB8lmOuMqIjbORG9s1aQJZHdM0"/>
+</div>
+<h4 class="font-headline font-bold text-primary">Bacillus subtilis (Serenade)</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+                                Biological fungicide that colonizes plant surfaces to prevent spore germination. Best used as a preventative rotational tool.
+                            </p>
+<span class="text-[10px] font-bold text-secondary uppercase tracking-widest">Efficiency: Moderate</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 2: Prevention & Archive (The Strategy) -->
+<div class="lg:col-span-5 flex flex-col gap-8">
+<!-- Future Prevention Card -->
+<div class="bg-tertiary text-on-tertiary rounded-xl p-8 relative overflow-hidden shadow-xl">
+<div class="relative z-10">
+<h2 class="text-xl font-headline font-bold mb-6">Long-Term Prevention</h2>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-tertiary-fixed-dim">rebase_edit</span>
+<div>
+<span class="block font-bold text-sm">Strategic Crop Rotation</span>
+<span class="block text-xs opacity-70 mt-1">Implement a 3-year cycle. Avoid planting Solanaceae (potatoes, peppers) in Sector 4B until 2027.</span>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-tertiary-fixed-dim">verified</span>
+<div>
+<span class="block font-bold text-sm">Resistant Cultivars</span>
+<span class="block text-xs opacity-70 mt-1">Switch to 'Iron Lady' or 'Mountain Merit' tomato varieties for the next planting season.</span>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-tertiary-fixed-dim">air</span>
+<div>
+<span class="block font-bold text-sm">Airflow Architecture</span>
+<span class="block text-xs opacity-70 mt-1">Increase row spacing to 24 inches to facilitate rapid leaf drying during high humidity.</span>
+</div>
+</li>
+</ul>
+</div>
+<!-- Decorative Element -->
+<div class="absolute -bottom-10 -right-10 w-48 h-48 bg-tertiary-container rounded-full opacity-20 blur-3xl"></div>
+</div>
+<!-- Analysis Summary Side-Car -->
+<div class="bg-surface-container-high rounded-xl p-6">
+<h3 class="text-xs font-label font-bold tracking-widest text-secondary uppercase mb-4">Historical Context</h3>
+<div class="space-y-4">
+<div class="p-4 bg-surface-container-low rounded-lg">
+<div class="flex justify-between items-center mb-1">
+<span class="text-xs font-bold text-primary">Prevalence</span>
+<span class="text-xs text-secondary">22% Area Impact</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[22%]"></div>
+</div>
+</div>
+<p class="text-[11px] text-on-surface-variant leading-relaxed italic">
+                            "Last recorded outbreak in this region was July 2019. Spore counts are currently rising due to consistent evening fog."
+                        </p>
+</div>
+</div>
+<!-- Step Diagram (Simple SVG) -->
+<div class="p-8 border border-outline-variant/20 rounded-xl flex flex-col items-center">
+<span class="text-xs font-label uppercase tracking-widest text-secondary mb-6">Spore Lifecycle Awareness</span>
+<div class="w-full flex justify-between items-center px-4">
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+<span class="text-[10px] text-center">Free Moisture<br/>(4-8 hrs)</span>
+</div>
+<div class="h-[1px] flex-1 bg-outline-variant/30 mx-2 relative">
+<div class="absolute -top-1 right-0 w-2 h-2 border-t border-r border-outline-variant rotate-45"></div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">microbiology</span>
+<span class="text-[10px] text-center">Spore<br/>Germination</span>
+</div>
+<div class="h-[1px] flex-1 bg-outline-variant/30 mx-2 relative">
+<div class="absolute -top-1 right-0 w-2 h-2 border-t border-r border-outline-variant rotate-45"></div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">cancel</span>
+<span class="text-[10px] text-center">Tissue<br/>Death</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f1f5ea] dark:bg-stone-900 w-full py-12 px-8 flex flex-col items-center gap-4 mt-auto">
+<span class="font-['Manrope'] font-bold text-[#15451d] text-xl">AgroGuard</span>
+<div class="flex gap-6">
+<a class="text-[#15451d] opacity-70 hover:opacity-100 transition-opacity font-['Work_Sans'] text-xs font-light" href="#">Privacy</a>
+<a class="text-[#15451d] opacity-70 hover:opacity-100 transition-opacity font-['Work_Sans'] text-xs font-light" href="#">Terms</a>
+<a class="text-[#15451d] opacity-70 hover:opacity-100 transition-opacity font-['Work_Sans'] text-xs font-light" href="#">Support</a>
+</div>
+<p class="text-[#15451d] dark:text-[#88cc8e] font-['Work_Sans'] text-xs font-light">© 2024 AgroGuard Digital Archive. Cultivating Intelligence.</p>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#f7fbf0]/70 dark:bg-stone-950/70 backdrop-blur-xl border-t border-[#15451d]/10 md:hidden shadow-[0_-4px_24px_rgba(0,0,0,0.04)]">
+<a class="flex flex-col items-center justify-center text-[#616036] dark:text-stone-400 px-4 py-2 hover:text-[#15451d] transition-transform active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#616036] dark:text-stone-400 px-4 py-2 hover:text-[#15451d] transition-transform active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider mt-1">Analysis</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#15451d] text-white rounded-xl px-4 py-2 transition-transform active:scale-95 shadow-lg" href="#">
+<span class="material-symbols-outlined" data-icon="psychiatry">psychiatry</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider mt-1">Treatments</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#616036] dark:text-stone-400 px-4 py-2 hover:text-[#15451d] transition-transform active:scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider mt-1">History</span>
+</a>
+</nav>
+</body></html>

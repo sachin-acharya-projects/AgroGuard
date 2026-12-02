@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AgroGuard | History &amp; Records</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#616036",
+                        "on-secondary-fixed-variant": "#494921",
+                        "on-primary-fixed-variant": "#215027",
+                        "tertiary-fixed-dim": "#abcbde",
+                        "inverse-on-surface": "#eef2e7",
+                        "surface-tint": "#39693c",
+                        "tertiary-container": "#385767",
+                        "on-tertiary-fixed-variant": "#2b4b5a",
+                        "outline": "#72796f",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#1d1d00",
+                        "primary-fixed-dim": "#9fd49d",
+                        "on-surface-variant": "#414940",
+                        "surface-container-low": "#f1f5ea",
+                        "surface-bright": "#f7fbf0",
+                        "surface": "#f7fbf0",
+                        "on-primary-fixed": "#002106",
+                        "surface-container-highest": "#e0e4d9",
+                        "background": "#f7fbf0",
+                        "tertiary-fixed": "#c7e7fb",
+                        "on-primary-container": "#a0d49e",
+                        "error": "#ba1a1a",
+                        "surface-variant": "#e0e4d9",
+                        "on-secondary-container": "#67663b",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#181d16",
+                        "outline-variant": "#c1c9bd",
+                        "secondary-fixed": "#e8e5af",
+                        "primary": "#15451d",
+                        "surface-dim": "#d7dcd1",
+                        "inverse-surface": "#2d322a",
+                        "on-tertiary-container": "#acccdf",
+                        "inverse-primary": "#9fd49d",
+                        "on-background": "#181d16",
+                        "secondary-container": "#e8e5af",
+                        "surface-container-high": "#e5eadf",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#cbc995",
+                        "on-tertiary-fixed": "#001e2b",
+                        "surface-container": "#ebefe4",
+                        "primary-container": "#2e5d32",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary": "#20404f",
+                        "primary-fixed": "#baf0b8",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Work Sans"],
+                        "label": ["Work Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Work Sans', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-[#f7fbf0] dark:bg-stone-950 sticky top-0 z-50">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-[#15451d] dark:text-[#88cc8e] font-['Manrope'] tracking-tighter">AgroGuard</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-[#616036] dark:text-stone-400 hover:bg-[#f1f5ea] dark:hover:bg-stone-800 transition-colors px-3 py-1 rounded-lg" href="#">Home</a>
+<a class="text-[#616036] dark:text-stone-400 hover:bg-[#f1f5ea] dark:hover:bg-stone-800 transition-colors px-3 py-1 rounded-lg" href="#">Analysis</a>
+<a class="text-[#616036] dark:text-stone-400 hover:bg-[#f1f5ea] dark:hover:bg-stone-800 transition-colors px-3 py-1 rounded-lg" href="#">Treatments</a>
+<a class="text-[#15451d] dark:text-[#88cc8e] font-bold border-b-2 border-[#15451d]" href="#">History</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined p-2 rounded-full hover:bg-[#f1f5ea] transition-colors" data-icon="dark_mode">dark_mode</button>
+<button class="material-symbols-outlined p-2 rounded-full hover:bg-[#f1f5ea] transition-colors" data-icon="account_circle">account_circle</button>
+</div>
+</div>
+</header>
+<main class="flex-grow max-w-7xl w-full mx-auto px-6 py-8">
+<!-- Header Section -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="space-y-2">
+<span class="text-label-md uppercase tracking-[0.15em] text-secondary font-semibold text-xs">Phytosanitary Log</span>
+<h1 class="text-4xl md:text-5xl font-extrabold text-primary tracking-tight">History &amp; Records</h1>
+<p class="text-on-surface-variant max-w-xl">A comprehensive chronological archive of your garden's health diagnostics, treatment responses, and environmental cycles.</p>
+</div>
+<!-- Search and Filter Bar -->
+<div class="flex items-center gap-3 w-full md:w-auto">
+<div class="relative flex-grow md:w-72">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline-variant" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-3 bg-surface-container-low border-none border-b-2 border-outline/20 focus:border-primary focus:ring-0 text-sm transition-all outline-none" placeholder="Search diagnosis..." type="text"/>
+</div>
+<button class="bg-surface-container-high p-3 rounded-xl hover:bg-surface-container-highest transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+<span class="hidden md:inline text-sm font-medium">Filter</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Stats Bento Mini -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<div class="bg-surface-container-low p-6 rounded-xl flex items-center gap-4">
+<div class="bg-primary-fixed p-3 rounded-full text-primary">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div>
+<div class="text-2xl font-bold text-primary tracking-tight">128</div>
+<div class="text-xs uppercase tracking-widest text-on-surface-variant font-medium">Analyses Run</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl flex items-center gap-4">
+<div class="bg-secondary-container p-3 rounded-full text-secondary">
+<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span>
+</div>
+<div>
+<div class="text-2xl font-bold text-primary tracking-tight">94%</div>
+<div class="text-xs uppercase tracking-widest text-on-surface-variant font-medium">Recovery Rate</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl flex items-center gap-4">
+<div class="bg-tertiary-fixed p-3 rounded-full text-tertiary">
+<span class="material-symbols-outlined" data-icon="eco">eco</span>
+</div>
+<div>
+<div class="text-2xl font-bold text-primary tracking-tight">12</div>
+<div class="text-xs uppercase tracking-widest text-on-surface-variant font-medium">Ongoing Cases</div>
+</div>
+</div>
+</section>
+<!-- History Grid -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<!-- Record Card 1 -->
+<div class="bg-surface-container-lowest group hover:bg-surface-container-low transition-colors duration-300 rounded-xl overflow-hidden flex flex-col sm:flex-row">
+<div class="w-full sm:w-48 h-48 sm:h-auto overflow-hidden relative">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="close-up of a tomato leaf with yellow spots showing early symptoms of blight with soft sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2U5_S1gkfTrZP4BpcE5NdcYziiU7SH_ZbmzNpXt1B8RAPxziXUqvCClTKYMw2KzTCIL8eRKg8cRNoW0KCfEHEToKxXx6q0CGQn4szay_DfQiRTO1hxrtgtd29o0tKs62SD0JWKwQGWXiKFDt32NRlI-mwdOgu1_YFrSEHgQA5wEtTZcvYSUQCynxuv3mKl4qIqshSHZ4eQWdLPXiRM1UkkQxnNJqgsEThQ0bedrgPJ_w4TqlrW2bS9H4mJn4k3HHCEORpttN8lReE"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md px-2 py-1 rounded text-[10px] font-bold tracking-tighter uppercase">ID: AG-4822</div>
+</div>
+<div class="p-6 flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-2">
+<span class="text-xs font-medium text-secondary">Oct 24, 2023 • 14:20</span>
+<span class="bg-primary-fixed text-on-primary-fixed-variant text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-widest">Resolved</span>
+</div>
+<h3 class="text-xl font-bold text-primary leading-tight mb-2">Early Blight (Alternaria solani)</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Affecting Heirloom Tomato plot B-4. Treatment with organic copper fungicide was successful after 14 days.</p>
+</div>
+<div class="mt-4 pt-4 border-t border-outline/10 flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center border-2 border-surface">
+<span class="material-symbols-outlined text-xs" data-icon="psychiatry">psychiatry</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-tertiary-container flex items-center justify-center border-2 border-surface">
+<span class="material-symbols-outlined text-xs text-white" data-icon="water_drop">water_drop</span>
+</div>
+</div>
+<button class="text-primary font-bold text-xs uppercase tracking-widest flex items-center gap-1 hover:gap-2 transition-all">
+                            Full Record <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Record Card 2 -->
+<div class="bg-surface-container-lowest group hover:bg-surface-container-low transition-colors duration-300 rounded-xl overflow-hidden flex flex-col sm:flex-row">
+<div class="w-full sm:w-48 h-48 sm:h-auto overflow-hidden relative">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="vibrant green cucumber leaves with fine white powdery spots in a greenhouse setting with diffuse lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA19sfbziIlSeINCUIU_WCK7nYuldWYYhSzPUM7Zg8J4x6hm0-kncLFM_1bPPE_k2-PBbPASTm3ky2sQLDqKSnD1YXBP1RET9KapM-j2srbugB88ATB-PUKDZagfwQW4lZFMU2UHVeCv9r61MBwwIY8dDCit4SVAol1TqGVhS_0RjKBqSkoEjjtJMhugh-OefbzsDueudHue45UDDm0FC-fKe3kgvyvCJWMS11pqNlNXj-zORdjkLyguhqUDbwx2NzxBGH64X5SMuew"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md px-2 py-1 rounded text-[10px] font-bold tracking-tighter uppercase">ID: AG-4910</div>
+</div>
+<div class="p-6 flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-2">
+<span class="text-xs font-medium text-secondary">Nov 02, 2023 • 09:15</span>
+<span class="bg-secondary-container text-on-secondary-container text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-widest">Ongoing</span>
+</div>
+<h3 class="text-xl font-bold text-primary leading-tight mb-2">Powdery Mildew</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Detected on English Cucumber foliage. Monitoring spread after initial neem oil application.</p>
+</div>
+<div class="mt-4 pt-4 border-t border-outline/10 flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center border-2 border-surface">
+<span class="material-symbols-outlined text-xs" data-icon="psychiatry">psychiatry</span>
+</div>
+</div>
+<button class="text-primary font-bold text-xs uppercase tracking-widest flex items-center gap-1 hover:gap-2 transition-all">
+                            Full Record <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Record Card 3 -->
+<div class="bg-surface-container-lowest group hover:bg-surface-container-low transition-colors duration-300 rounded-xl overflow-hidden flex flex-col sm:flex-row">
+<div class="w-full sm:w-48 h-48 sm:h-auto overflow-hidden relative">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="close-up of healthy vibrant kale leaves covered in morning dew with crisp details and high contrast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeQdeTy0QJ0zG32xw7qtmmi0d5-a08Tcm2WCmFw9JonjFPR04gtkZ0DLPe3AmJJQvjZjq09dQgXdafGQnoJXg5EMR-MuuQQCNJvYOddVvHd9rEqFqKAFX3aHGmVn5bmB_h79b7um78BwsX6Odx8b69GS-8LMpUUolEgxX4Vhw5htOEasGc4fGgjrYMXfhC21sV3exnjyhaUD8juFXZgN-EKhDwa_RROFhNVrszDkPHWx-SWOUbO4kD5p3AAcDm2lvH0Uyl2f5NJYuv"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md px-2 py-1 rounded text-[10px] font-bold tracking-tighter uppercase">ID: AG-5002</div>
+</div>
+<div class="p-6 flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-2">
+<span class="text-xs font-medium text-secondary">Nov 15, 2023 • 07:45</span>
+<span class="bg-primary-fixed text-on-primary-fixed-variant text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-widest">Healthy</span>
+</div>
+<h3 class="text-xl font-bold text-primary leading-tight mb-2">Optimal Nutrient Uptake</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Lacinato Kale showing exceptional vigor. No pests or pathogens detected. Soil pH balanced at 6.8.</p>
+</div>
+<div class="mt-4 pt-4 border-t border-outline/10 flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center border-2 border-surface">
+<span class="material-symbols-outlined text-xs" data-icon="verified">verified</span>
+</div>
+</div>
+<button class="text-primary font-bold text-xs uppercase tracking-widest flex items-center gap-1 hover:gap-2 transition-all">
+                            Full Record <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Record Card 4 -->
+<div class="bg-surface-container-lowest group hover:bg-surface-container-low transition-colors duration-300 rounded-xl overflow-hidden flex flex-col sm:flex-row">
+<div class="w-full sm:w-48 h-48 sm:h-auto overflow-hidden relative">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="wilted brownish leaves on a pepper plant with dry cracked soil in the background showing drought stress" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBi2CbhUFTTBPhnLAC9qnfeVYDETK_Uo1mPVuCz75acTIazB2JRx8J_8OTgL8R1A2CjcYty2hKP_3mrAL_0msL1WGC2obby70nwK2CQ1g6bybDxphBmSadCxpyGtRAlxh-v6bBS5oCQUjuyB-uEvfU07AjhZXP5dFNZA_IHBMVoK4Tvil-Tb6Zdx-QGxH5e6R5Dg68qUXNyQY61G5vHiK-AQYs9QxzHodz23kSZIp6WpI1XG4RGOH_3qB1sGgUOKGyF7RwDlP5i40T"/>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md px-2 py-1 rounded text-[10px] font-bold tracking-tighter uppercase">ID: AG-5118</div>
+</div>
+<div class="p-6 flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-2">
+<span class="text-xs font-medium text-secondary">Nov 28, 2023 • 16:50</span>
+<span class="bg-error-container text-on-error-container text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-widest">Urgent</span>
+</div>
+<h3 class="text-xl font-bold text-primary leading-tight mb-2">Localized Drought Stress</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Section D drip line blockage identified. Bell peppers showing signs of extreme wilting.</p>
+</div>
+<div class="mt-4 pt-4 border-t border-outline/10 flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full bg-error-container flex items-center justify-center border-2 border-surface">
+<span class="material-symbols-outlined text-xs text-error" data-icon="warning">warning</span>
+</div>
+</div>
+<button class="text-primary font-bold text-xs uppercase tracking-widest flex items-center gap-1 hover:gap-2 transition-all">
+                            Full Record <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Pagination -->
+<div class="flex items-center justify-center gap-2 mt-16 mb-12">
+<button class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-outline hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-xl bg-primary text-white flex items-center justify-center text-sm font-bold">1</button>
+<button class="w-10 h-10 rounded-xl bg-surface-container-low text-on-surface flex items-center justify-center text-sm font-bold hover:bg-surface-container-high transition-colors">2</button>
+<button class="w-10 h-10 rounded-xl bg-surface-container-low text-on-surface flex items-center justify-center text-sm font-bold hover:bg-surface-container-high transition-colors">3</button>
+<span class="mx-2 text-outline">...</span>
+<button class="w-10 h-10 rounded-xl bg-surface-container-low text-on-surface flex items-center justify-center text-sm font-bold hover:bg-surface-container-high transition-colors">12</button>
+<button class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-outline hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f1f5ea] dark:bg-stone-900 w-full py-12 px-8 flex flex-col items-center gap-4 mt-auto">
+<div class="font-['Manrope'] font-bold text-[#15451d] text-xl">AgroGuard</div>
+<div class="flex gap-6">
+<a class="font-['Work_Sans'] text-xs font-light text-[#15451d] dark:text-[#88cc8e] opacity-70 hover:opacity-100 transition-opacity" href="#">Privacy</a>
+<a class="font-['Work_Sans'] text-xs font-light text-[#15451d] dark:text-[#88cc8e] opacity-70 hover:opacity-100 transition-opacity underline" href="#">Terms</a>
+<a class="font-['Work_Sans'] text-xs font-light text-[#15451d] dark:text-[#88cc8e] opacity-70 hover:opacity-100 transition-opacity" href="#">Support</a>
+</div>
+<div class="font-['Work_Sans'] text-xs font-light text-[#15451d] dark:text-[#88cc8e]">© 2024 AgroGuard Digital Archive. Cultivating Intelligence.</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#f7fbf0]/70 dark:bg-stone-950/70 backdrop-blur-xl shadow-[0_-4px_24px_rgba(0,0,0,0.04)] rounded-t-xl border-t border-[#15451d]/10">
+<a class="flex flex-col items-center justify-center text-[#616036] dark:text-stone-400 px-4 py-2 hover:text-[#15451d] dark:hover:text-[#88cc8e]" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#616036] dark:text-stone-400 px-4 py-2 hover:text-[#15451d] dark:hover:text-[#88cc8e]" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider">Analysis</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#616036] dark:text-stone-400 px-4 py-2 hover:text-[#15451d] dark:hover:text-[#88cc8e]" href="#">
+<span class="material-symbols-outlined" data-icon="psychiatry">psychiatry</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider">Treatments</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#15451d] text-white rounded-xl px-4 py-2 scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider">History</span>
+</a>
+</nav>
+</body></html>

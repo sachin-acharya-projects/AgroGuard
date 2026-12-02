@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AgroGuard | Analysis Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#616036",
+                    "on-secondary-fixed-variant": "#494921",
+                    "on-primary-fixed-variant": "#215027",
+                    "tertiary-fixed-dim": "#abcbde",
+                    "inverse-on-surface": "#eef2e7",
+                    "surface-tint": "#39693c",
+                    "tertiary-container": "#385767",
+                    "on-tertiary-fixed-variant": "#2b4b5a",
+                    "outline": "#72796f",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed": "#1d1d00",
+                    "primary-fixed-dim": "#9fd49d",
+                    "on-surface-variant": "#414940",
+                    "surface-container-low": "#f1f5ea",
+                    "surface-bright": "#f7fbf0",
+                    "surface": "#f7fbf0",
+                    "on-primary-fixed": "#002106",
+                    "surface-container-highest": "#e0e4d9",
+                    "background": "#f7fbf0",
+                    "tertiary-fixed": "#c7e7fb",
+                    "on-primary-container": "#a0d49e",
+                    "error": "#ba1a1a",
+                    "surface-variant": "#e0e4d9",
+                    "on-secondary-container": "#67663b",
+                    "on-primary": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#181d16",
+                    "outline-variant": "#c1c9bd",
+                    "secondary-fixed": "#e8e5af",
+                    "primary": "#15451d",
+                    "surface-dim": "#d7dcd1",
+                    "inverse-surface": "#2d322a",
+                    "on-tertiary-container": "#acccdf",
+                    "inverse-primary": "#9fd49d",
+                    "on-background": "#181d16",
+                    "secondary-container": "#e8e5af",
+                    "surface-container-high": "#e5eadf",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#cbc995",
+                    "on-tertiary-fixed": "#001e2b",
+                    "surface-container": "#ebefe4",
+                    "primary-container": "#2e5d32",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary": "#20404f",
+                    "primary-fixed": "#baf0b8",
+                    "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        .font-headline { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .furrow-gradient {
+            background: linear-gradient(135deg, #15451d 0%, #2e5d32 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-[#f7fbf0] dark:bg-stone-950 sticky top-0 z-40">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<h1 class="text-2xl font-bold text-[#15451d] dark:text-[#88cc8e] font-['Manrope'] tracking-tighter">AgroGuard</h1>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-[#616036] dark:text-stone-400 font-['Work_Sans'] hover:bg-[#f1f5ea] transition-colors px-3 py-1 rounded-lg" href="#">Home</a>
+<a class="text-[#15451d] dark:text-[#88cc8e] font-bold border-b-2 border-[#15451d] font-['Work_Sans'] px-3 py-1" href="#">Analysis</a>
+<a class="text-[#616036] dark:text-stone-400 font-['Work_Sans'] hover:bg-[#f1f5ea] transition-colors px-3 py-1 rounded-lg" href="#">Treatments</a>
+<a class="text-[#616036] dark:text-stone-400 font-['Work_Sans'] hover:bg-[#f1f5ea] transition-colors px-3 py-1 rounded-lg" href="#">History</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary cursor-pointer" data-icon="dark_mode">dark_mode</span>
+<span class="material-symbols-outlined text-secondary cursor-pointer" data-icon="account_circle">account_circle</span>
+</div>
+</div>
+</header>
+<main class="flex-grow w-full max-w-7xl mx-auto px-6 py-8 md:py-12">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Side Column: Image Upload Display (4 cols) -->
+<aside class="md:col-span-5 lg:col-span-4 space-y-6">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
+<div class="relative group">
+<img alt="Tomato leaf analysis" class="w-full aspect-square object-cover" data-alt="Close-up macro shot of a tomato leaf showing distinctive brown late blight spots under soft natural daylight in a greenhouse" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiLMSAK_xcvVsxXniTqgmM-LD-sFbQkqbQ0GBGpNZIwPnWXJw5D76ORWVJFIwFtyyko6gfuMQeRubbyhny5HMcfkc_R269cjAYmSxKjcbK-7gz-JhlxpNyZqONTqSIECpxpjpPovBYnHiqLoK2O2GdOfexR__lBTvLUx-aHyhINY1oQLA4Fu6kbPQXUK-Oxv7IbjvAIAD6sfoNv2A-KmmuOh6LIkl2abuUg8er5Hd5hWe1Oqch0D2dMAz7uOfbrxWguYMPg2ylu1Li"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary/80 backdrop-blur-md text-white px-3 py-1 rounded-full text-xs font-bold font-headline uppercase tracking-widest">Captured Insight</span>
+</div>
+</div>
+<div class="p-6 bg-surface-container-low border-t border-outline-variant/10">
+<p class="text-xs font-label uppercase tracking-widest text-secondary mb-2">Analysis Metadata</p>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between text-sm">
+<span class="opacity-60">Source:</span>
+<span class="font-medium">Field A-12 / Cam-04</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="opacity-60">Timestamp:</span>
+<span class="font-medium">Oct 24, 2024 · 09:42 AM</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Confidence Score Radial Shell -->
+<div class="bg-tertiary-container text-on-tertiary-container p-6 rounded-xl relative overflow-hidden">
+<div class="absolute -right-8 -bottom-8 opacity-10">
+<span class="material-symbols-outlined text-9xl" data-icon="verified">verified</span>
+</div>
+<p class="text-xs uppercase tracking-widest font-label mb-1">AI Confidence Score</p>
+<div class="flex items-baseline gap-2">
+<span class="text-5xl font-headline font-extrabold tracking-tighter">98<span class="text-2xl font-normal">%</span></span>
+<span class="text-sm opacity-80 italic">Highly Probable</span>
+</div>
+<div class="mt-4 h-1.5 w-full bg-white/20 rounded-full overflow-hidden">
+<div class="h-full bg-primary-fixed w-[98%]"></div>
+</div>
+</div>
+</aside>
+<!-- Main Column: Analysis Details (8/7 cols) -->
+<div class="md:col-span-7 lg:col-span-8 space-y-8">
+<!-- Identification Header -->
+<section class="space-y-2">
+<div class="flex items-center gap-2 mb-2">
+<span class="bg-error-container text-on-error-container px-3 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-tighter">Critical Alert</span>
+</div>
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold text-primary tracking-tighter leading-none">Late Blight</h2>
+<p class="text-xl text-secondary font-medium italic">Phytophthora infestans</p>
+</section>
+<!-- Editorial Grid (Bento Style) -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<!-- Symptoms Card -->
+<div class="bg-surface-container-low p-6 rounded-xl border-l-4 border-primary">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="visibility">visibility</span>
+<h3 class="font-headline text-lg font-bold">Observed Symptoms</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex gap-3 text-sm leading-relaxed">
+<span class="text-primary font-bold">•</span>
+<span>Dark, water-soaked spots on lower leaves that rapidly enlarge into irregular lesions.</span>
+</li>
+<li class="flex gap-3 text-sm leading-relaxed">
+<span class="text-primary font-bold">•</span>
+<span>White, fuzzy mold growth visible on the undersides of leaves during high humidity.</span>
+</li>
+<li class="flex gap-3 text-sm leading-relaxed">
+<span class="text-primary font-bold">•</span>
+<span>Distinctive "burning" effect on foliage starting from the margins.</span>
+</li>
+</ul>
+</div>
+<!-- Environmental Conditions Card -->
+<div class="bg-surface-container-low p-6 rounded-xl">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="thermostat">thermostat</span>
+<h3 class="font-headline text-lg font-bold">Environmental Factors</h3>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-3 bg-surface-container-lowest rounded-lg">
+<span class="text-sm">Relative Humidity</span>
+<span class="font-bold text-error">92% High</span>
+</div>
+<div class="flex items-center justify-between p-3 bg-surface-container-lowest rounded-lg">
+<span class="text-sm">Ambient Temp</span>
+<span class="font-bold">18°C Optimal</span>
+</div>
+<div class="flex items-center justify-between p-3 bg-surface-container-lowest rounded-lg">
+<span class="text-sm">Leaf Wetness</span>
+<span class="font-bold">Persistent</span>
+</div>
+</div>
+</div>
+<!-- Root Causes Card -->
+<div class="lg:col-span-2 bg-surface-container-low p-6 rounded-xl">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="hub">hub</span>
+<h3 class="font-headline text-lg font-bold">Probable Causes</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<p class="text-sm leading-relaxed opacity-80">
+                                Late blight is primarily driven by oomycete pathogens that thrive in cool, wet conditions. The infection likely originated from infected tubers or wind-borne sporangia from adjacent fields.
+                            </p>
+<div class="flex flex-wrap gap-2 content-start">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-medium">Spore Migration</span>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-medium">Over-irrigation</span>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-medium">Contaminated Soil</span>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-medium">Infected Seedlings</span>
+</div>
+</div>
+</div>
+</div>
+<!-- CTA Action Bar -->
+<div class="pt-4 flex flex-col sm:flex-row gap-4 items-center">
+<button class="w-full sm:w-auto furrow-gradient text-white font-headline font-bold px-8 py-4 rounded-xl flex items-center justify-center gap-3 shadow-lg hover:opacity-90 transition-all active:scale-95">
+                        View Treatment Protocols
+                        <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="w-full sm:w-auto bg-surface-container-high text-on-surface font-headline font-bold px-8 py-4 rounded-xl flex items-center justify-center gap-3 hover:bg-surface-container-highest transition-all">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+                        Export Report
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f1f5ea] dark:bg-stone-900 w-full py-12 px-8 flex flex-col items-center gap-4 mt-auto">
+<div class="font-['Manrope'] font-bold text-[#15451d] text-xl">AgroGuard</div>
+<div class="flex gap-6">
+<a class="font-['Work_Sans'] text-xs font-light text-[#15451d] opacity-70 hover:opacity-100 transition-opacity" href="#">Privacy</a>
+<a class="font-['Work_Sans'] text-xs font-light text-[#15451d] opacity-70 hover:opacity-100 transition-opacity" href="#">Terms</a>
+<a class="font-['Work_Sans'] text-xs font-light text-[#15451d] opacity-70 hover:opacity-100 transition-opacity" href="#">Support</a>
+</div>
+<p class="font-['Work_Sans'] text-xs font-light text-[#15451d] opacity-70">© 2024 AgroGuard Digital Archive. Cultivating Intelligence.</p>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#f7fbf0]/70 dark:bg-stone-950/70 backdrop-blur-xl border-t border-[#15451d]/10 shadow-[0_-4px_24px_rgba(0,0,0,0.04)]">
+<div class="flex flex-col items-center justify-center text-[#616036] dark:text-stone-400 px-4 py-2 hover:text-[#15451d]">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#15451d] text-white rounded-xl px-4 py-2 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="analytics" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider mt-1">Analysis</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#616036] dark:text-stone-400 px-4 py-2 hover:text-[#15451d]">
+<span class="material-symbols-outlined" data-icon="psychiatry">psychiatry</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider mt-1">Treatments</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#616036] dark:text-stone-400 px-4 py-2 hover:text-[#15451d]">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider mt-1">History</span>
+</div>
+</nav>
+</body></html>

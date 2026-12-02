@@ -1,0 +1,92 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #15451d;
+  --color-primary-container: #2e5d32;
+  --color-primary-fixed: #baf0b8;
+  --color-primary-fixed-dim: #9fd49d;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #a0d49e;
+  --color-on-primary-fixed: #002106;
+  --color-on-primary-fixed-variant: #215027;
+
+  --color-secondary: #616036;
+  --color-secondary-container: #e8e5af;
+  --color-secondary-fixed: #e8e5af;
+  --color-secondary-fixed-dim: #cbc995;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #67663b;
+  --color-on-secondary-fixed: #1d1d00;
+  --color-on-secondary-fixed-variant: #494921;
+
+  --color-tertiary: #20404f;
+  --color-tertiary-container: #385767;
+  --color-tertiary-fixed: #c7e7fb;
+  --color-tertiary-fixed-dim: #abcbde;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #acccdf;
+  --color-on-tertiary-fixed: #001e2b;
+  --color-on-tertiary-fixed-variant: #2b4b5a;
+
+  --color-surface: #f7fbf0;
+  --color-surface-dim: #d7dcd1;
+  --color-surface-bright: #f7fbf0;
+  --color-surface-variant: #e0e4d9;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f1f5ea;
+  --color-surface-container: #ebefe4;
+  --color-surface-container-high: #e5eadf;
+  --color-surface-container-highest: #e0e4d9;
+  --color-on-surface: #181d16;
+  --color-on-surface-variant: #414940;
+  --color-outline: #72796f;
+  --color-outline-variant: #c1c9bd;
+  --color-inverse-surface: #2d322a;
+  --color-inverse-on-surface: #eef2e7;
+  --color-inverse-primary: #9fd49d;
+  --color-surface-tint: #39693c;
+
+  --color-background: #f7fbf0;
+  --color-on-background: #181d16;
+
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+
+  --font-headline: Manrope, sans-serif;
+  --font-body: Work Sans, sans-serif;
+  --font-label: Work Sans, sans-serif;
+
+  --radius-xl: 0.75rem;
+}
+
+@layer base {
+  :root {
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-headline);
+    letter-spacing: -0.02em;
+  }
+}
+
+.furrow-gradient {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-container) 100%);
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+}

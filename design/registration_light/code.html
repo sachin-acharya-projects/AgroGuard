@@ -1,0 +1,198 @@
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#e5eadf",
+                    "tertiary": "#20404f",
+                    "surface-container-highest": "#e0e4d9",
+                    "secondary": "#616036",
+                    "surface-variant": "#e0e4d9",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#abcbde",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#39693c",
+                    "primary-fixed-dim": "#9fd49d",
+                    "on-tertiary-fixed-variant": "#2b4b5a",
+                    "tertiary-fixed": "#c7e7fb",
+                    "tertiary-container": "#385767",
+                    "surface-container": "#ebefe4",
+                    "on-secondary-fixed": "#1d1d00",
+                    "on-background": "#181d16",
+                    "secondary-container": "#e8e5af",
+                    "on-surface-variant": "#414940",
+                    "primary-container": "#2e5d32",
+                    "error-container": "#ffdad6",
+                    "surface": "#f7fbf0",
+                    "inverse-surface": "#2d322a",
+                    "on-tertiary-container": "#acccdf",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f7fbf0",
+                    "on-tertiary-fixed": "#001e2b",
+                    "secondary-fixed-dim": "#cbc995",
+                    "inverse-primary": "#9fd49d",
+                    "primary": "#15451d",
+                    "on-primary-fixed-variant": "#215027",
+                    "primary-fixed": "#baf0b8",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed-variant": "#494921",
+                    "outline-variant": "#c1c9bd",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#eef2e7",
+                    "on-primary-container": "#a0d49e",
+                    "on-secondary-container": "#67663b",
+                    "surface-dim": "#d7dcd1",
+                    "on-surface": "#181d16",
+                    "on-primary-fixed": "#002106",
+                    "secondary-fixed": "#e8e5af",
+                    "outline": "#72796f",
+                    "background": "#f7fbf0",
+                    "on-error-container": "#93000a",
+                    "surface-container-low": "#f1f5ea",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Work Sans"],
+                    "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .furrow-gradient {
+            background: linear-gradient(135deg, #15451d 0%, #2e5d32 100%);
+        }
+        .glass-panel {
+            background: rgba(224, 228, 217, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<div class="min-h-screen flex flex-col md:flex-row overflow-hidden">
+<!-- Left Column: Branding & Immersive Visual -->
+<section class="relative w-full md:w-[40%] furrow-gradient flex flex-col justify-between p-12 overflow-hidden">
+<!-- Decorative Grain Texture (Simulated) -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBloz0liCKJG4nljYTMtwiPtsEL_HVmBlBDB9VMjqy40ZPllnH-_6scSdNTxMiHTPfxQyouUWiPk_EkgBR7dTTZBYTEmgxYtXn27Rw4uLQayy3_GDrGZSokqmMv07zHVAYXVFEbHX1y_DfrxKdoo1DpccodRdnjaJj1rjGWFQfP9u6je8nBdJB3aH9Ahhv4oluQ7NjYHbnb2Nqvv35a-xLEZ9Po0-prqWScZot1YrYbEGpR-owxFX4_WvXHyzfeUJRERM_n7MusDH23');"></div>
+<div class="relative z-10">
+<header class="flex items-center gap-3">
+<div class="w-10 h-10 bg-primary-fixed flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-primary" data-icon="agriculture" style="font-variation-settings: 'FILL' 1;">agriculture</span>
+</div>
+<span class="text-2xl font-headline font-extrabold text-primary-fixed tracking-tighter">AgroGuard</span>
+</header>
+</div>
+<div class="relative z-10 mt-auto">
+<h1 class="text-5xl md:text-6xl font-headline font-extrabold text-primary-fixed leading-none tracking-tight mb-6">
+                    Cultivating <br/>Digital Resilience.
+                </h1>
+<p class="text-on-primary-container text-lg max-w-sm opacity-90 leading-relaxed font-light">
+                    Join the Terra-Digital Archive. Secure your agricultural intelligence with precision monitoring and sovereign data management.
+                </p>
+<div class="mt-12 flex gap-4">
+<div class="flex flex-col">
+<span class="text-primary-fixed text-3xl font-headline font-bold">12k+</span>
+<span class="text-primary-fixed/60 text-xs font-label uppercase tracking-widest">Active Fields</span>
+</div>
+<div class="w-px h-10 bg-primary-fixed/20"></div>
+<div class="flex flex-col">
+<span class="text-primary-fixed text-3xl font-headline font-bold">99.9%</span>
+<span class="text-primary-fixed/60 text-xs font-label uppercase tracking-widest">Uptime Record</span>
+</div>
+</div>
+</div>
+<!-- Absolute positioned background element for artistic depth -->
+<div class="absolute -bottom-20 -right-20 w-96 h-96 bg-primary-container rounded-full opacity-30 blur-3xl"></div>
+</section>
+<!-- Right Column: Registration Canvas -->
+<main class="w-full md:w-[60%] flex items-center justify-center p-6 md:p-24 bg-surface">
+<div class="w-full max-w-md">
+<div class="mb-10">
+<h2 class="text-3xl font-headline font-bold text-primary mb-2">Create Archive Access</h2>
+<p class="text-secondary font-medium">Enter your credentials to begin field initialization.</p>
+</div>
+<form class="space-y-6">
+<!-- Name Input -->
+<div class="group">
+<label class="block text-[10px] font-label font-semibold text-secondary uppercase tracking-[0.2em] mb-1 group-focus-within:text-primary transition-colors" for="full_name">Full Name</label>
+<div class="relative">
+<input class="w-full bg-surface-container-highest/30 border-0 border-b-2 border-outline-variant py-3 px-0 focus:ring-0 focus:border-primary transition-all text-on-surface placeholder:text-outline/50" id="full_name" name="full_name" placeholder="E.g. Elias Thorne" type="text"/>
+</div>
+</div>
+<!-- Email Input -->
+<div class="group">
+<label class="block text-[10px] font-label font-semibold text-secondary uppercase tracking-[0.2em] mb-1 group-focus-within:text-primary transition-colors" for="email">Email Address</label>
+<div class="relative">
+<input class="w-full bg-surface-container-highest/30 border-0 border-b-2 border-outline-variant py-3 px-0 focus:ring-0 focus:border-primary transition-all text-on-surface placeholder:text-outline/50" id="email" name="email" placeholder="archive@agroguard.tech" type="email"/>
+</div>
+</div>
+<!-- Password Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="group">
+<label class="block text-[10px] font-label font-semibold text-secondary uppercase tracking-[0.2em] mb-1 group-focus-within:text-primary transition-colors" for="password">Password</label>
+<div class="relative">
+<input class="w-full bg-surface-container-highest/30 border-0 border-b-2 border-outline-variant py-3 px-0 focus:ring-0 focus:border-primary transition-all text-on-surface" id="password" name="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="group">
+<label class="block text-[10px] font-label font-semibold text-secondary uppercase tracking-[0.2em] mb-1 group-focus-within:text-primary transition-colors" for="confirm_password">Confirm Password</label>
+<div class="relative">
+<input class="w-full bg-surface-container-highest/30 border-0 border-b-2 border-outline-variant py-3 px-0 focus:ring-0 focus:border-primary transition-all text-on-surface" id="confirm_password" name="confirm_password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+</div>
+<!-- Terms Checkbox -->
+<div class="flex items-start gap-3 pt-2">
+<div class="flex items-center h-5">
+<input class="w-5 h-5 rounded-lg border-outline-variant text-primary focus:ring-primary/20 bg-surface" id="terms" type="checkbox"/>
+</div>
+<label class="text-sm text-on-surface-variant leading-tight" for="terms">
+                            I acknowledge the <a class="text-primary font-bold hover:underline" href="#">Terms of Service</a> and consent to the digital harvesting protocols described in the <a class="text-primary font-bold hover:underline" href="#">Privacy Policy</a>.
+                        </label>
+</div>
+<!-- CTA Actions -->
+<div class="pt-6 space-y-4">
+<button class="w-full furrow-gradient text-on-primary py-4 rounded-xl font-headline font-bold tracking-tight shadow-lg shadow-primary/10 active:scale-[0.98] transition-all" type="submit">
+                            Create Account
+                        </button>
+<div class="text-center">
+<p class="text-sm text-secondary">
+                                Already have an account? 
+                                <a class="text-primary font-bold hover:text-primary-container transition-colors ml-1" href="#">Login</a>
+</p>
+</div>
+</div>
+</form>
+<!-- Footer Links - Minimal -->
+<footer class="mt-20 pt-8 border-t border-outline-variant/10 flex flex-wrap gap-6 justify-center md:justify-start">
+<span class="text-[10px] font-label uppercase tracking-widest text-outline">© 2024 AgroGuard</span>
+<a class="text-[10px] font-label uppercase tracking-widest text-outline hover:text-primary transition-colors" href="#">Security</a>
+<a class="text-[10px] font-label uppercase tracking-widest text-outline hover:text-primary transition-colors" href="#">Support</a>
+</footer>
+</div>
+</main>
+</div>
+<!-- Background Decorative Element: Subtle Image Grain -->
+<div class="fixed inset-0 pointer-events-none z-50 opacity-[0.03] mix-blend-overlay">
+<img class="w-full h-full object-cover" data-alt="abstract macro texture of paper grain and organic fibers with soft neutral lighting and subtle noise" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgR_PtOveGIodVZso6BtnagIGKyfX_Noylf_CH0y2GlVTv5YxZFFwJxNUghKyMq__KpRN24wvJbn2ntR-aAn0Na0DKEU361HiEJoX8DSbJx0ldJHo4-n_C2zFla2wjtXgamYwRZAYxj2LiLsGvT908pbqW7y0XPCyHBN8riKQP3qlg3aIpjUWZMHkYJcrWNFMjvDbM7I9YCm75MdNUl5nW1yh3M2tFsOnEkRlDZODcRgXAVqy-OW9a8_7xFO1zArOMDbIrh_2DFRy5"/>
+</div>
+</body></html>

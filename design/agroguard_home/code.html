@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AgroGuard - Digital Agricultural Archive</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "secondary": "#616036",
+                "on-secondary-fixed-variant": "#494921",
+                "on-primary-fixed-variant": "#215027",
+                "tertiary-fixed-dim": "#abcbde",
+                "inverse-on-surface": "#eef2e7",
+                "surface-tint": "#39693c",
+                "tertiary-container": "#385767",
+                "on-tertiary-fixed-variant": "#2b4b5a",
+                "outline": "#72796f",
+                "error-container": "#ffdad6",
+                "on-secondary-fixed": "#1d1d00",
+                "primary-fixed-dim": "#9fd49d",
+                "on-surface-variant": "#414940",
+                "surface-container-low": "#f1f5ea",
+                "surface-bright": "#f7fbf0",
+                "surface": "#f7fbf0",
+                "on-primary-fixed": "#002106",
+                "surface-container-highest": "#e0e4d9",
+                "background": "#f7fbf0",
+                "tertiary-fixed": "#c7e7fb",
+                "on-primary-container": "#a0d49e",
+                "error": "#ba1a1a",
+                "surface-variant": "#e0e4d9",
+                "on-secondary-container": "#67663b",
+                "on-primary": "#ffffff",
+                "on-tertiary": "#ffffff",
+                "on-surface": "#181d16",
+                "outline-variant": "#c1c9bd",
+                "secondary-fixed": "#e8e5af",
+                "primary": "#15451d",
+                "surface-dim": "#d7dcd1",
+                "inverse-surface": "#2d322a",
+                "on-tertiary-container": "#acccdf",
+                "inverse-primary": "#9fd49d",
+                "on-background": "#181d16",
+                "secondary-container": "#e8e5af",
+                "surface-container-high": "#e5eadf",
+                "on-error": "#ffffff",
+                "secondary-fixed-dim": "#cbc995",
+                "on-tertiary-fixed": "#001e2b",
+                "surface-container": "#ebefe4",
+                "primary-container": "#2e5d32",
+                "on-secondary": "#ffffff",
+                "surface-container-lowest": "#ffffff",
+                "tertiary": "#20404f",
+                "primary-fixed": "#baf0b8",
+                "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "fontFamily": {
+                "headline": ["Manrope"],
+                "body": ["Work Sans"],
+                "label": ["Work Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .furrow-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 2rem;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-[#f7fbf0] dark:bg-stone-950 sticky top-0 z-50">
+<nav class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto font-['Manrope'] tracking-tighter">
+<div class="text-2xl font-bold text-[#15451d] dark:text-[#88cc8e]">AgroGuard</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-[#15451d] dark:text-[#88cc8e] font-bold border-b-2 border-[#15451d] hover:bg-[#f1f5ea] dark:hover:bg-stone-800 transition-colors py-1" href="#">Home</a>
+<a class="text-[#616036] dark:text-stone-400 hover:bg-[#f1f5ea] dark:hover:bg-stone-800 transition-colors py-1" href="#">Analysis</a>
+<a class="text-[#616036] dark:text-stone-400 hover:bg-[#f1f5ea] dark:hover:bg-stone-800 transition-colors py-1" href="#">Treatments</a>
+<a class="text-[#616036] dark:text-stone-400 hover:bg-[#f1f5ea] dark:hover:bg-stone-800 transition-colors py-1" href="#">History</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-[#f1f5ea] dark:hover:bg-stone-800 transition-colors text-[#15451d] dark:text-[#88cc8e]">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+<button class="p-2 rounded-full hover:bg-[#f1f5ea] dark:hover:bg-stone-800 transition-colors text-[#15451d] dark:text-[#88cc8e]">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="min-h-screen">
+<!-- Hero Section: Organic Brutalism Asymmetric Layout -->
+<section class="relative w-full overflow-hidden pt-12 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="furrow-grid items-center">
+<div class="col-span-12 md:col-span-7">
+<span class="inline-block px-4 py-1 rounded-full bg-secondary-container text-on-secondary-container text-xs font-semibold tracking-widest uppercase mb-6">Precision Intelligence</span>
+<h1 class="text-5xl md:text-7xl font-extrabold font-headline leading-[1.1] tracking-tighter text-primary mb-6">
+                        AgroGuard
+                    </h1>
+<p class="text-xl md:text-2xl text-secondary font-light max-w-xl mb-10 leading-relaxed">
+                        Image-Based plant disease detection. Curating the future of agricultural health through deep learning and botanical expertise.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="px-8 py-4 bg-gradient-to-br from-primary to-primary-container text-white rounded-xl font-semibold shadow-lg hover:opacity-90 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">upload_file</span>
+                            Upload Image
+                        </button>
+<button class="px-8 py-4 bg-surface-container-high text-on-surface rounded-xl font-semibold hover:bg-surface-container-highest transition-all flex items-center justify-center gap-2">
+                            Explore Archive
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="col-span-12 md:col-span-5 relative">
+<div class="aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl bg-surface-container-low border-[12px] border-surface-container-lowest">
+<img alt="Healthy green leaves" class="w-full h-full object-cover" data-alt="Close-up of vibrant green potato plant leaves with sharp detail and soft morning light on a plantation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSIXTx9er78fP_HPzy1zhQagQrTT7LGBYUmOCpwpEN1DBAIvpxgCGelQEzHramVj9itDbzkNuIPj1JtJ-MAuroRgjsPhvuvxNx_mz-_txRhs3guPTTcaTbVXUAmxOW72hkAdfGcL67_-9_nfR3yqiG6ANVC1jwotsdpiFbP2ml8vq450oNT0YbgQ8yjByVQYUEsLQXwGK-QeDSa4KPa4OLW4H6D0yY1WllOjzu9A74wsOqz-gRipha0g3JNYB-8ZBkYnVD5i6XvHWM"/>
+</div>
+<!-- Data Floating Overlay (Glassmorphism) -->
+<div class="absolute -bottom-6 -left-12 p-6 bg-surface-variant/70 backdrop-blur-xl rounded-2xl shadow-xl border border-white/20 hidden lg:block">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">analytics</span>
+</div>
+<div>
+<p class="text-xs font-bold text-primary tracking-widest uppercase">Detection Rate</p>
+<p class="text-2xl font-headline font-bold">99.2% Accuracy</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works: The Furrow Effect Layout -->
+<section class="bg-surface-container-low py-24 px-6 md:px-12">
+<div class="max-w-7xl mx-auto">
+<div class="mb-16">
+<h2 class="text-3xl font-headline font-extrabold tracking-tighter text-primary mb-2">How it works</h2>
+<p class="text-secondary font-medium">From sensor to insight in seconds.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Step 1 -->
+<div class="group">
+<div class="mb-6 h-1 w-24 bg-primary/20 group-hover:bg-primary transition-colors"></div>
+<span class="text-6xl font-headline font-extrabold text-primary/5 select-none block mb-4">01</span>
+<h3 class="text-xl font-bold font-headline mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">photo_camera</span>
+                            Capture Image
+                        </h3>
+<p class="text-on-surface-variant leading-relaxed font-light">
+                            Take a high-resolution photo of the affected plant foliage or stem using your mobile device or specialized drone sensor.
+                        </p>
+</div>
+<!-- Step 2 -->
+<div class="group">
+<div class="mb-6 h-1 w-24 bg-primary/20 group-hover:bg-primary transition-colors"></div>
+<span class="text-6xl font-headline font-extrabold text-primary/5 select-none block mb-4">02</span>
+<h3 class="text-xl font-bold font-headline mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">neurology</span>
+                            ML Analysis
+                        </h3>
+<p class="text-on-surface-variant leading-relaxed font-light">
+                            Our proprietary neural network scans for 400+ distinct pathogens, identifying patterns invisible to the naked eye.
+                        </p>
+</div>
+<!-- Step 3 -->
+<div class="group">
+<div class="mb-6 h-1 w-24 bg-primary/20 group-hover:bg-primary transition-colors"></div>
+<span class="text-6xl font-headline font-extrabold text-primary/5 select-none block mb-4">03</span>
+<h3 class="text-xl font-bold font-headline mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">healing</span>
+                            Prescription
+                        </h3>
+<p class="text-on-surface-variant leading-relaxed font-light">
+                            Receive a localized treatment plan, including organic alternatives and preventive measures to secure your yield.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Feature Bento Grid -->
+<section class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-6 h-auto md:h-[600px]">
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-lowest rounded-3xl p-10 flex flex-col justify-between border border-outline-variant/10 shadow-sm relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="text-3xl font-headline font-extrabold tracking-tighter text-primary mb-4">Field Mapping Integration</h3>
+<p class="text-secondary max-w-sm">Overlay disease detection data directly onto your GPS-mapped farm boundaries.</p>
+</div>
+<div class="mt-8 rounded-2xl overflow-hidden h-48 bg-tertiary-container/10">
+<img alt="Aerial farm map" class="w-full h-full object-cover opacity-60" data-alt="Aerial drone photography of geometric farm fields in multiple shades of green and brown during clear daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYdIbmgru34XsGM2TseefENIs9VddL4ZBghLVLcQgxo7WXO8Q4q0eakUQwSlsIC91-2lrAQSys5xDTiEwM-Gtp8z9d3TUEFu4IYYvuoSJTnXKoZuh-kqJtnnrjRbHdZgsUtsnmMTmfLqL1tOHZGfqdRzujy89Tiw-4f4KNfM7E-aOFXAe8oRE7JQ8KT610yBzfpoqIzkV0l3UL6BRuIzz1YMzLpyBVwOSgcXUnPdsOdQh5riwzirKczd7QPfHiJGi7l1m9SOkVE40f"/>
+</div>
+</div>
+<div class="md:col-span-2 bg-gradient-to-r from-tertiary to-tertiary-container rounded-3xl p-8 text-white flex items-center justify-between">
+<div>
+<h3 class="text-xl font-headline font-bold mb-2">Real-time Alerts</h3>
+<p class="text-on-tertiary-container text-sm">Instant notification when a new pathogen threat enters your region.</p>
+</div>
+<span class="material-symbols-outlined text-4xl opacity-50">notifications_active</span>
+</div>
+<div class="bg-primary rounded-3xl p-8 text-white flex flex-col justify-center items-center text-center">
+<span class="text-3xl font-bold font-headline mb-1">15k+</span>
+<p class="text-primary-fixed text-xs uppercase tracking-widest">Active Farmers</p>
+</div>
+<div class="bg-secondary-container rounded-3xl p-8 text-on-secondary-container flex flex-col justify-center items-center text-center">
+<span class="text-3xl font-bold font-headline mb-1">24/7</span>
+<p class="text-on-secondary-fixed-variant text-xs uppercase tracking-widest">Support Access</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#f7fbf0]/70 dark:bg-stone-950/70 backdrop-blur-xl border-t border-[#15451d]/10 shadow-[0_-4px_24px_rgba(0,0,0,0.04)] rounded-t-xl">
+<div class="flex flex-col items-center justify-center bg-[#15451d] text-white rounded-xl px-4 py-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#616036] dark:text-stone-400 px-4 py-2 hover:text-[#15451d] dark:hover:text-[#88cc8e]">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider mt-1">Analysis</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#616036] dark:text-stone-400 px-4 py-2 hover:text-[#15451d] dark:hover:text-[#88cc8e]">
+<span class="material-symbols-outlined">psychiatry</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider mt-1">Treatments</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#616036] dark:text-stone-400 px-4 py-2 hover:text-[#15451d] dark:hover:text-[#88cc8e]">
+<span class="material-symbols-outlined">history</span>
+<span class="font-['Work_Sans'] text-[10px] font-medium uppercase tracking-wider mt-1">History</span>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="w-full py-12 px-8 flex flex-col items-center gap-4 mt-auto bg-[#f1f5ea] dark:bg-stone-900">
+<div class="font-['Manrope'] font-bold text-[#15451d] text-xl">AgroGuard</div>
+<div class="flex gap-8 font-['Work_Sans'] text-xs font-light text-[#15451d]">
+<a class="opacity-70 hover:opacity-100 hover:underline transition-all" href="#">Privacy</a>
+<a class="opacity-70 hover:opacity-100 hover:underline transition-all" href="#">Terms</a>
+<a class="opacity-70 hover:opacity-100 hover:underline transition-all" href="#">Support</a>
+</div>
+<div class="font-['Work_Sans'] text-xs font-light text-[#15451d] opacity-70">
+            © 2024 AgroGuard Digital Archive. Cultivating Intelligence.
+        </div>
+</footer>
+</body></html>
